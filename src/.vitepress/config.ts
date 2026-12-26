@@ -2,10 +2,10 @@
 /* Copyright © 2025 Inkdex */
 
 import { defineConfig } from "vitepress";
-import headConfig from "./config/headConfig";
-import navbarConfig from "./config/navigation/navbar";
-import sidebarConfig from "./config/navigation/sidebar";
-import socialLinks from "./config/navigation/socialLinks";
+import headConfig from "./config/headConfig.ts";
+import navbarConfig from "./config/navigation/navbar.ts";
+import sidebarConfig from "./config/navigation/sidebar.ts";
+import socialLinks from "./config/navigation/socialLinks.ts";
 
 const hostname = "https://inkdex.github.io";
 
