@@ -5,14 +5,21 @@
 
 ## General
 
-### How do I install Paperback version 0.9?
+### How do I install Paperback?
 
 <details>
   <summary>Answer</summary>
 
-Paperback version 0.9 is still in development. It's accessible through TestFlight
-for Papaerback Patreon supporters and Discord boosters. More info can be found on
-the [official Paperback website](https://paperback.moe).
+Paperback is available on the [App Store](https://apps.apple.com/us/app/paperback-comic-manga-reader/id1626613373), which distributes the stable versions. Alpha and beta versions are available on TestFlight. More info can be found on the [official Paperback website](https://paperback.moe).
+
+</details>
+
+### What is the difference between Paperback version 0.8 and 0.9?
+
+<details>
+  <summary>Answer</summary>
+
+Version 0.9 has superseded 0.8 in the App Store. Extensions made for 0.8 can be installed on 0.9, but they are not always compatible, and extensions made for 0.7 and below are not usable at all.
 
 </details>
 
@@ -22,18 +29,23 @@ the [official Paperback website](https://paperback.moe).
   <summary>Answer</summary>
 
 - Tap the _cog icon_ to open **_Settings_**.
-  - iOS: <!-- TODO: Add image -->
+  - iOS:
+
+    <div align="center">
+        <img src="/v0.9/settings-cog-iOS.avif" alt="Settings Cog iOS" width="300" />
+    </div>
+
   - macOS/iPadOS:
 
-<div align="center">
-    <img src="/v0.9/settings-cog.avif" alt="Settings Cog (macOS/iPadOS)" width="300" />
-</div>
+    <div align="center">
+        <img src="/v0.9/settings-cog-iPadOS-MacOS.avif" alt="Settings Cog (macOS/iPadOS)" width="300" />
+    </div>
 
 - The version number can be found under the Paperback logo and name (e.g. v0.9-r21).
 
-<div align="center">
-    <img src="/v0.9/paperback-version.avif" alt="Paperback Version" width="300" />
-</div>
+  <div align="center">
+      <img src="/v0.9/paperback-version.avif" alt="Paperback Version" width="300" />
+  </div>
 
 </details>
 
@@ -43,22 +55,27 @@ the [official Paperback website](https://paperback.moe).
   <summary>Answer</summary>
 
 - Tap the _cog icon_ → **_Settings_** → **_Extensions_**.
-  - iOS: <!-- TODO: Add image -->
+  - iOS:
+
+    <div align="center">
+        <img src="/v0.9/settings-cog-iOS.avif" alt="Settings Cog iOS" width="300" />
+    </div>
+
   - macOS/iPadOS:
 
-<div align="center">
-    <img src="/v0.9/settings-cog.avif" alt="Settings Cog (macOS/iPadOS)" width="300" />
-</div>
-
-<div align="center">
-    <img src="/v0.9/settings-extensions.avif" alt="Settings - Extensions" width="300" />
-</div>
+    <div align="center">
+        <img src="/v0.9/settings-cog-iPadOS-MacOS.avif" alt="Settings Cog (macOS/iPadOS)" width="300" />
+    </div>
+- Go to the Extensions page
+    <div align="center">
+        <img src="/v0.9/settings-extensions.avif" alt="Settings - Extensions" width="300" />
+    </div>
 
 - The extension's version number will be displayed underneath its name.
 
-<div align="center">
-    <img src="/v0.9/extension-version.avif" alt="Extension Version" width="300" />
-</div>
+  <div align="center">
+      <img src="/v0.9/extension-version.avif" alt="Extension Version" width="300" />
+  </div>
 
 </details>
 
@@ -227,46 +244,46 @@ You can configure Paperback to limit this to one version per chapter:
 
 - Open the title view so that the chapter list is displayed.
 
-<!-- TODO: Add image -->
+  <!-- TODO: Add image -->
 
 - Tap the _ellipsis icon (...)_ → **_Manage Version Priority_**.
 
-<div align="center">
-    <img src="/v0.9/ellipsis-within-chapter-listing.avif" alt="Chapter List Ellipsis" width="300" />
-</div>
+  <div align="center">
+      <img src="/v0.9/ellipsis-within-chapter-listing.avif" alt="Chapter List Ellipsis" width="300" />
+  </div>
 
-<div align="center">
-    <img src="/v0.9/ellipsis-menu-pop-up.avif" alt="Ellipsis Menu Pop-Up - Manage Version Priority" width="300" />
-</div>
+  <div align="center">
+      <img src="/v0.9/ellipsis-menu-pop-up.avif" alt="Ellipsis Menu Pop-Up - Manage Version Priority" width="300" />
+  </div>
 
 - A page titled **Title Settings** will open.
 
-<div align="center">
-    <img src="/v0.9/title-settings.avif" alt="Title Settings" width="300" />
-</div>
+  <div align="center">
+      <img src="/v0.9/title-settings.avif" alt="Title Settings" width="300" />
+  </div>
 
 - In the section titled **Available Versions**, tap one or more groups to move them
   up to the **Prioritised Versions** section.
 
-<div align="center">
-    <img src="/v0.9/prioritised-versions.avif" alt="Title Settings - PRIORITISED VERSIONS" width="300" />
-</div>
+  <div align="center">
+      <img src="/v0.9/prioritised-versions.avif" alt="Title Settings - PRIORITISED VERSIONS" width="300" />
+  </div>
 
 - If you have more than one group in the **Prioritised Versions** section, you can
   long-press the hamburger icon and drag to reorder them. The order determines the
   priority used for selecting chapter versions.
 
-<div align="center">
-    <img src="/v0.9/prioritised-versions-order.avif" alt="Title Settings - PRIORITISED VERSIONS Order" width="300" />
-</div>
+  <div align="center">
+      <img src="/v0.9/prioritised-versions-order.avif" alt="Title Settings - PRIORITISED VERSIONS Order" width="300" />
+  </div>
 
 - If you enable the **Hide Other Versions** setting, it will only display those
   listed in the **Prioritised Versions** section. It will display another group
   only if those in **Prioritised Versions** do not have that specific chapter available.
 
-<div align="center">
-    <img src="/v0.9/hide-other-versions-setting.avif" alt="Hide Other Versions Setting" width="300" />
-</div>
+  <div align="center">
+      <img src="/v0.9/hide-other-versions-setting.avif" alt="Hide Other Versions Setting" width="300" />
+  </div>
 
 </details>
 
@@ -281,13 +298,13 @@ You can configure Paperback to limit this to one version per chapter:
   - iOS: <!-- TODO: Add image -->
   - macOS/iPadOS:
 
-<div align="center">
-    <img src="/v0.9/settings-cog.avif" alt="Settings Cog (macOS/iPadOS)" width="300" />
-</div>
+    <div align="center">
+        <img src="/v0.9/settings-cog-iPadOS-MacOS.avif" alt="Settings Cog (macOS/iPadOS)" width="300" />
+    </div>
 
-<div align="center">
-    <img src="/v0.9/settings-extensions.avif" alt="Settings - Extensions" width="300" />
-</div>
+    <div align="center">
+        <img src="/v0.9/settings-extensions.avif" alt="Settings - Extensions" width="300" />
+    </div>
 
 - Tap the extension whose language settings you wish to adjust.
 - Tap **_Settings_** → **_Languages_**.
@@ -304,13 +321,13 @@ You can configure Paperback to limit this to one version per chapter:
   - iOS: <!-- TODO: Add image -->
   - macOS/iPadOS:
 
-<div align="center">
-    <img src="/v0.9/settings-cog.avif" alt="Settings Cog (macOS/iPadOS)" width="300" />
-</div>
+    <div align="center">
+        <img src="/v0.9/settings-cog-iPadOS-MacOS.avif" alt="Settings Cog (macOS/iPadOS)" width="300" />
+    </div>
 
-<div align="center">
-    <img src="/v0.9/settings-extensions.avif" alt="Settings - Extensions" width="300" />
-</div>
+    <div align="center">
+        <img src="/v0.9/settings-extensions.avif" alt="Settings - Extensions" width="300" />
+    </div>
 
 - Tap the extension whose language settings you wish to adjust.
 - Tap **_Settings_** → **_Content Settings_** → **_Languages_**.
@@ -327,30 +344,30 @@ There are two common reasons for this:
 
 1. **MangaDex itself is filtering content.**
 
-- Tap the _cog icon_ → **_Settings_** → **_Extensions_**.
-  - iOS: <!-- TODO: Add image -->
-  - macOS/iPadOS:
+   - Tap the _cog icon_ → **_Settings_** → **_Extensions_**.
+     - iOS: <!-- TODO: Add image -->
+     - macOS/iPadOS:
 
-<div align="center">
-    <img src="/v0.9/settings-cog.avif" alt="Settings Cog (macOS/iPadOS)" width="300" />
-</div>
+       <div align="center">
+           <img src="/v0.9/settings-cog-iPadOS-MacOS.avif" alt="Settings Cog (macOS/iPadOS)" width="300" />
+       </div>
 
-<div align="center">
-    <img src="/v0.9/settings-extensions.avif" alt="Settings - Extensions" width="300" />
-</div>
+       <div align="center">
+           <img src="/v0.9/settings-extensions.avif" alt="Settings - Extensions" width="300" />
+       </div>
 
-- Tap **_MangaDex_**.
-- Tap **_Settings_** → **_Content Settings_** → **_Content Rating_**.
+   - Tap **_MangaDex_**.
+   - Tap **_Settings_** → **_Content Settings_** → **_Content Rating_**.
 
 2. **The chapters are not hosted on MangaDex, but instead link to external sites.**
 
-- Open the title in Paperback.
-- If the title is hosted externally, you will see the following error:
+   - Open the title in Paperback.
+   - If the title is hosted externally, you will see the following error:
 
-::: danger An error occurred
-A Javascript error occurred: Chapters are hosted externally outside MangaDex, you
-will need to use another source or read it online.
-:::
+   ::: danger An error occurred
+   A Javascript error occurred: Chapters are hosted externally outside MangaDex, you
+   will need to use another source or read it online.
+   :::
 
 </details>
 
